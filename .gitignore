@@ -1,0 +1,17 @@
+# Rust build artifacts
+native/target/
+
+# Node / test dependencies
+tests/node_modules/
+
+# SQLite databases (local test files)
+*.db
+*.db-shm
+*.db-wal
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
